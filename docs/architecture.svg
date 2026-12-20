@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f7356"/></marker><marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c99a2e"/></marker></defs>
+<rect width="1200" height="800" fill="#f8f5ec"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#ddd6c4" stroke-width="1.5" rx="8"/>
+<text x="40" y="50" font-family="'Noto Sans CJK KR', sans-serif" font-size="27" font-weight="900" fill="#0f3d2e" text-anchor="start" letter-spacing="0">시급지기 WageKeeper — system architecture</text>
+<text x="40" y="72" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="400" fill="#5c6b63" text-anchor="start" letter-spacing="0">One static page inside one browser tab: no server, no API key, no network request after load. What you paste never leaves the tab.</text>
+<rect x="858" y="26" width="308" height="38" rx="999" fill="#0f3d2e" stroke="#0f3d2e" stroke-width="1.5"/>
+<text x="1012" y="50" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="700" fill="#fbf1d3" text-anchor="middle" letter-spacing="0">● 100% client-side · 0 network calls</text>
+<rect x="30" y="92" width="1140" height="592" rx="18" fill="#fffdf7" stroke="#cfc7b4" stroke-width="2"/>
+<text x="50" y="116" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="800" fill="#5c6b63" text-anchor="start" letter-spacing="1.2">BROWSER TAB — GitHub Pages static site (index.html + style.css + src/*.js)</text>
+<rect x="50" y="130" width="548" height="70" rx="12" fill="#eef7f1" stroke="#b9d8c5" stroke-width="1.5"/>
+<text x="66" y="155" font-family="'Noto Sans CJK KR', sans-serif" font-size="15" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">① Paste documents</text>
+<text x="66" y="176" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#4a5a52" text-anchor="start" letter-spacing="0">employment contract (optional) + payslip (required) — Korean text, any layout</text>
+<rect x="610" y="130" width="300" height="70" rx="12" fill="#eef7f1" stroke="#b9d8c5" stroke-width="1.5"/>
+<text x="626" y="155" font-family="'Noto Sans CJK KR', sans-serif" font-size="15" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">② Parser  src/parser.js</text>
+<text x="626" y="176" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#4a5a52" text-anchor="start" letter-spacing="0">tolerant regex → hourly, hours, 5+, probation,</text>
+<text x="626" y="191" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#4a5a52" text-anchor="start" letter-spacing="0">pay items, deductions, holiday status</text>
+<rect x="922" y="130" width="228" height="70" rx="12" fill="#eef7f1" stroke="#b9d8c5" stroke-width="1.5"/>
+<text x="938" y="155" font-family="'Noto Sans CJK KR', sans-serif" font-size="15" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">③ 4 synthetic samples</text>
+<text x="938" y="176" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#4a5a52" text-anchor="start" letter-spacing="0">src/samples.js — fictional</text>
+<text x="938" y="191" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#4a5a52" text-anchor="start" letter-spacing="0">night · café · logistics · clean</text>
+<line x1="324" y1="200" x2="324" y2="222" stroke="#1f7356" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="760" y1="200" x2="760" y2="222" stroke="#1f7356" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="1036" y1="200" x2="1036" y2="222" stroke="#1f7356" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="50" y="224" width="1100" height="274" rx="14" fill="#f3fbf6" stroke="#b9d8c5" stroke-width="1.5"/>
+<text x="66" y="247" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0.6">④ RULE BOOK — src/rules.js  (pure functions, no dependencies, no clock, no network)</text>
+<rect x="64" y="260" width="250" height="108" rx="10" fill="#fffdf7" stroke="#d6e7dc" stroke-width="1.2"/>
+<text x="78" y="282" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">Minimum wage (고용노동부 고시)</text>
+<text x="78" y="302" font-family="'Noto Sans Mono CJK KR', monospace" font-size="12" font-weight="500" fill="#33423a" text-anchor="start" letter-spacing="0">2024  ₩9,860   ·   2025  ₩10,030</text>
+<text x="78" y="320" font-family="'Noto Sans Mono CJK KR', monospace" font-size="12" font-weight="500" fill="#33423a" text-anchor="start" letter-spacing="0">2026  ₩10,320  ·   2027  ₩10,700</text>
+<text x="78" y="342" font-family="'Noto Sans CJK KR', sans-serif" font-size="11" font-weight="400" fill="#5c6b63" text-anchor="start" letter-spacing="0">Probation 90% gate: 12-month contract,</text>
+<text x="78" y="357" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="400" fill="#17211c" text-anchor="start" letter-spacing="0">≤3 months, not simple labour (art. 5②)</text>
+<rect x="326" y="260" width="300" height="108" rx="10" fill="#fffdf7" stroke="#d6e7dc" stroke-width="1.2"/>
+<text x="340" y="282" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">computeChecks()</text>
+<text x="340" y="302" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">base = rate × (month + OT + holiday)</text>
+<text x="340" y="320" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">holiday = (W÷40)×8 × weeks  (W ≥ 15, 개근)</text>
+<text x="340" y="338" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">OT · night · holiday premiums (5+ staff only)</text>
+<text x="340" y="356" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">‘holiday included’ rate → ÷ 1.2 check</text>
+<rect x="638" y="260" width="252" height="108" rx="10" fill="#fffdf7" stroke="#d6e7dc" stroke-width="1.2"/>
+<text x="652" y="282" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">Clause scanner — 16 rules</text>
+<text x="652" y="302" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">holiday-included · late fines · forfeit</text>
+<text x="652" y="320" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">inclusive wage · no premiums · no annual</text>
+<text x="652" y="338" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">4 insurances · uniform fees · deposits</text>
+<text x="652" y="356" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">each with quote + article + ask</text>
+<rect x="902" y="260" width="234" height="108" rx="10" fill="#fffdf7" stroke="#d6e7dc" stroke-width="1.2"/>
+<text x="916" y="282" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">Deductions &amp; duties</text>
+<text x="916" y="302" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">statutory vs review (art. 43①, 95)</text>
+<text x="916" y="320" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">written contract art. 17</text>
+<text x="916" y="338" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">pay statement art. 48②</text>
+<text x="916" y="356" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">annual art. 60 · severance act art. 4</text>
+<rect x="64" y="378" width="1072" height="48" rx="10" fill="#fffaf0" stroke="#ecd49b" stroke-width="1.2"/>
+<text x="78" y="398" font-family="'Noto Sans CJK KR', sans-serif" font-size="10.5" font-weight="800" fill="#9a6100" text-anchor="start" letter-spacing="0.8">STATUTE RECEIPTS (as of Dec 2026)</text>
+<text x="78" y="416" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.3" font-weight="400" fill="#5c6b63" text-anchor="start" letter-spacing="0">Minimum Wage Act art. 5②·6③·28 · Labour Standards Act art. 11①·17·20·43①·48②·54·55①·56·60·95 · Retirement Benefits Act art. 4 · Enforcement Decree art. 3·30</text>
+<line x1="600" y1="495" x2="600" y2="520" stroke="#1f7356" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="240" y1="495" x2="240" y2="520" stroke="#1f7356" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="960" y1="495" x2="960" y2="520" stroke="#1f7356" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="50" y="522" width="360" height="140" rx="12" fill="#fdf6e3" stroke="#e6d19a" stroke-width="1.5"/>
+<text x="66" y="546" font-family="'Noto Sans CJK KR', sans-serif" font-size="15" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">⑤ Result — src/app.js</text>
+<text x="66" y="568" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">Verdict card + 6 KPI cards</text>
+<text x="66" y="586" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">Breakdown table with arithmetic trace</text>
+<text x="66" y="604" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">Findings with highlighted clause quote</text>
+<text x="66" y="622" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">Deduction review · missing duties</text>
+<text x="66" y="644" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="700" fill="#9a6100" text-anchor="start" letter-spacing="0">instantly recalculates on any edit</text>
+<rect x="424" y="522" width="360" height="140" rx="12" fill="#fdf6e3" stroke="#e6d19a" stroke-width="1.5"/>
+<text x="440" y="546" font-family="'Noto Sans CJK KR', sans-serif" font-size="15" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">⑥ Act — letters &amp; steps</text>
+<text x="440" y="568" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">Polite message to the employer</text>
+<text x="440" y="586" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">Labour-office complaint draft (.txt)</text>
+<text x="440" y="604" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">Evidence checklist · 5 steps</text>
+<text x="440" y="622" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">1350 · labor.moel.go.kr · minwon</text>
+<text x="440" y="644" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="700" fill="#9a6100" text-anchor="start" letter-spacing="0">copy · print / PDF · download</text>
+<rect x="798" y="522" width="352" height="140" rx="12" fill="#fdf6e3" stroke="#e6d19a" stroke-width="1.5"/>
+<text x="814" y="546" font-family="'Noto Sans CJK KR', sans-serif" font-size="15" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">⑦ Bilingual &amp; private</text>
+<text x="814" y="568" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">한국어 / English toggle (i18n.js)</text>
+<text x="814" y="586" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">evidence ticks in localStorage only</text>
+<text x="814" y="604" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">no cookies, no analytics, no fonts CDN</text>
+<text x="814" y="622" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="400" fill="#33423a" text-anchor="start" letter-spacing="0">offline after first load</text>
+<text x="814" y="644" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.5" font-weight="700" fill="#9a6100" text-anchor="start" letter-spacing="0">print stylesheet hides inputs</text>
+<rect x="30" y="702" width="1140" height="66" rx="12" fill="#eef7f1" stroke="#b9d8c5" stroke-width="1.2"/>
+<text x="48" y="726" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="800" fill="#0f3d2e" text-anchor="start" letter-spacing="0">VERIFICATION — tools/check.py (headless Chromium via Playwright)</text>
+<text x="48" y="748" font-family="'Noto Sans CJK KR', sans-serif" font-size="11.3" font-weight="400" fill="#5c6b63" text-anchor="start" letter-spacing="0">85 checks · 4 samples exact amounts · year / 5-staff / attendance / rate edits · EN mode · payslip-only · copy / download / print · 390 px mobile · 0 console errors · 0 external requests</text>
+</svg>
