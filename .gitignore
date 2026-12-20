@@ -3,3 +3,4 @@ __pycache__/
 .DS_Store
 docs/_*.html
 docs/_stills/
+docs/demo/_raw/

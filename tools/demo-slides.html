@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 720px; overflow: hidden; font-family: "Noto Sans CJK KR", sans-serif; color: #17211c; }
+  body {
+    background:
+      radial-gradient(760px 480px at 94% -80px, rgba(231,181,60,.32), transparent 62%),
+      radial-gradient(680px 460px at -8% 110%, rgba(31,115,86,.20), transparent 60%),
+      #f8f5ec;
+    padding: 64px 72px; position: relative;
+  }
+  .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(15,61,46,.055) 1px, transparent 1px); background-size: 100% 40px; pointer-events: none; }
+  .top { display: flex; align-items: center; gap: 14px; position: relative; }
+  .mark { width: 54px; height: 54px; }
+  .brand { font-size: 34px; font-weight: 900; color: #0f3d2e; line-height: 1.05; }
+  .brand small { font-size: 18px; font-weight: 800; color: #5c6b63; margin-left: 8px; }
+  .pill { margin-left: auto; font-size: 14px; font-weight: 800; padding: 9px 16px; border-radius: 999px; background: #0f3d2e; color: #fbf1d3; }
+  .div-badge { display: inline-block; margin-top: 70px; font-size: 22px; font-weight: 900; color: #9a6100; background: #fbf1d3; border: 2px solid #e7b53c; padding: 8px 18px; border-radius: 999px; letter-spacing: .01em; }
+  h1 { position: relative; font-size: 84px; line-height: 1.08; letter-spacing: -.045em; color: #0f3d2e; margin-top: 22px; font-weight: 900; }
+  h1 em { font-style: normal; color: #b3261e; }
+  .sub { position: relative; font-size: 30px; line-height: 1.4; color: #33423a; margin-top: 18px; font-weight: 500; }
+  .meta { position: absolute; left: 72px; bottom: 56px; font-size: 21px; color: #33423a; font-weight: 600; }
+  .meta b { color: #0f3d2e; }
+  .foot { position: absolute; right: 72px; bottom: 56px; font-size: 17px; color: #5c6b63; }
+  .how h1 { font-size: 62px; margin-top: 26px; }
+  .steps { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 38px; }
+  .step { background: #fffdf7; border: 1px solid #ddd6c4; border-radius: 18px; padding: 20px 18px; box-shadow: 0 10px 26px rgba(23,33,28,.07); }
+  .step b { display: block; font-size: 15px; color: #9a6100; letter-spacing: .06em; margin-bottom: 6px; }
+  .step strong { display: block; font-size: 22px; color: #0f3d2e; line-height: 1.25; letter-spacing: -.02em; }
+  .step span { display: block; font-size: 15.5px; color: #5c6b63; margin-top: 8px; line-height: 1.5; }
+  .note { position: relative; margin-top: 30px; padding: 18px 22px; background: #eef7f1; border: 1px solid #b9d8c5; border-radius: 16px; font-size: 20px; color: #0f3d2e; font-weight: 700; }
+  .note small { display: block; font-size: 15.5px; font-weight: 500; color: #5c6b63; margin-top: 6px; }
+  .thanks { position: relative; margin-top: 26px; display: flex; justify-content: space-between; align-items: baseline; }
+  .thanks strong { font-size: 40px; color: #b3261e; letter-spacing: -.03em; }
+  .thanks a { font-size: 19px; color: #0f3d2e; font-weight: 700; text-decoration: none; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="grid"></div>
+
+<section id="intro">
+  <div class="top">
+    <svg class="mark" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="13" fill="#0f3d2e"/><circle cx="24" cy="24" r="14.5" fill="none" stroke="#f4c542" stroke-width="3.6"/><path d="M16 18l8 13 8-13M18 26h12" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="brand">시급지기 <small>WageKeeper</small></div>
+    <div class="pill">Cosmo Hacks 2026 · solo entry</div>
+  </div>
+  <div class="div-badge">College/University division</div>
+  <h1>Are you actually paid<br><em>what you are owed?</em></h1>
+  <p class="sub">Paste a Korean part-time contract and payslip —<br>find the underpaid wages, and write the message to get them back.</p>
+  <div class="meta"><b>Wonjun Hwang (황원준)</b> · Gyeongsang National University</div>
+  <div class="foot">100% client-side · 0 network requests</div>
+</section>
+
+<section id="how" class="how" hidden>
+  <div class="top">
+    <svg class="mark" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="13" fill="#0f3d2e"/><circle cx="24" cy="24" r="14.5" fill="none" stroke="#f4c542" stroke-width="3.6"/><path d="M16 18l8 13 8-13M18 26h12" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="brand">시급지기 <small>WageKeeper</small></div>
+    <div class="pill">How it was built</div>
+  </div>
+  <h1>Plain JavaScript. No server. No guessing.</h1>
+  <div class="steps">
+    <div class="step"><b>01 · READ</b><strong>Tolerant Korean parser</strong><span>Payslip &amp; contract → hourly rate, hours, premiums, probation, deductions, 5+ staff</span></div>
+    <div class="step"><b>02 · COMPUTE</b><strong>Pure rule engine</strong><span>Minimum wage 2024–2027, weekly-holiday pay, 50/100% premiums, probation gate, ÷1.2 check</span></div>
+    <div class="step"><b>03 · EXPLAIN</b><strong>16 clause rules + letters</strong><span>Statute, quote highlight, ask · employer message · labour-office complaint</span></div>
+    <div class="step"><b>04 · VERIFY</b><strong>85 browser checks</strong><span>4 samples, edits, EN/KO, mobile 390 px, 0 console errors, 0 external requests</span></div>
+  </div>
+  <div class="note">Built during the Cosmo Hacks build window with Pickle (AI assistant) for code, copy &amp; tests — every calculation runs in the page's own JavaScript.
+    <small>Sources: Ministry of Employment and Labor notices 2025-47 &amp; 2026-60 · Labour Standards Act · Minimum Wage Act (Dec 2026)</small></div>
+  <div class="thanks"><strong>Thank you!</strong><a>hwj030917-dev.github.io/wagekeeper</a></div>
+</section>
+
+<script>
+  function show() {
+    var h = (location.hash || '#intro').slice(1);
+    document.getElementById('intro').hidden = (h !== 'intro');
+    document.getElementById('how').hidden = (h !== 'how');
+  }
+  window.addEventListener('hashchange', show);
+  show();
+</script>
+</body>
+</html>
